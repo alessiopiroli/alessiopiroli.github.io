@@ -63,6 +63,31 @@ In my spare time, I enjoy bouldering, playing the piano, and reading.
 <a id="projects"></a>
 
 
+<!-- CLIP Project -->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/clip.webp' alt="Top-5 text-to-image retrieval results on the Flickr8k test set." width="100%">
+    </div>
+  </div>
+  
+  <div class='paper-box-text'>
+    
+    <a href="https://github.com/alessiopiroli/clip_from_scratch">
+      <strong>CLIP from scratch</strong>
+    </a>
+    <br>
+    Implementation from scratch of the paper
+    <i>
+     Learning Transferable Visual Models From Natural Language Supervision
+    </i>
+    in PyTorch.
+    <br>
+  </div>
+</div>
+
+
 <!-- ImageGPT Project -->
 
 <div class='paper-box'>

@@ -63,6 +63,31 @@ In my spare time, I enjoy bouldering, playing the piano, and reading.
 <a id="projects"></a>
 
 
+<!-- TimeSformer Project -->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/timesformer.webp' alt="TimeSformer predictions on the UCF11 validation set." width="100%">
+    </div>
+  </div>
+  
+  <div class='paper-box-text'>
+    
+    <a href="https://github.com/alessiopiroli/timesformer_from_scratch">
+      <strong>TimeSfomer from scratch</strong>
+    </a>
+    <br>
+    Implementation from scratch of the paper
+    <i>
+     Is Space-Time Attention All You Need for Video Understanding?
+    </i>
+    in PyTorch.
+    <br>
+  </div>
+</div>
+
+
 <!-- CLIP Project -->
 
 <div class='paper-box'>

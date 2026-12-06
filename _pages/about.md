@@ -63,6 +63,32 @@ In my spare time, I enjoy bouldering, playing the piano, and reading.
 <a id="projects"></a>
 
 
+<!-- MoCo Project -->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/moco.webp' alt="Cosine similarity between the embeddings of two augmented views of images." width="100%">
+    </div>
+  </div>
+  
+  <div class='paper-box-text'>
+    
+    <a href="https://github.com/alessiopiroli/moco_from_scratch">
+      <strong>MoCo from scratch</strong>
+    </a>
+    <br>
+    Implementation from scratch of the paper
+    <i>
+     Momentum Contrast for Unsupervised Visual Representation Learning
+    </i>
+    in PyTorch.
+    <br>
+  </div>
+</div>
+
+
+
 <!-- TimeSformer Project -->
 
 <div class='paper-box'>

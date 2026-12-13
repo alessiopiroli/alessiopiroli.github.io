@@ -63,6 +63,31 @@ In my spare time, I enjoy bouldering, playing the piano, and reading.
 <a id="projects"></a>
 
 
+<!-- DINO Project -->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/dino.webp' alt="Pascal VOC images on the top row and their DINO attention maps on the bottom row." width="100%">
+    </div>
+  </div>
+  
+  <div class='paper-box-text'>
+    
+    <a href="https://github.com/alessiopiroli/dino_from_scratch">
+      <strong>DINO from scratch</strong>
+    </a>
+    <br>
+    Implementation from scratch of the paper
+    <i>
+     Emerging Properties in Self-Supervised Vision Transformers
+    </i>
+    in PyTorch.
+    <br>
+  </div>
+</div>
+
+
 <!-- MoCo Project -->
 
 <div class='paper-box'>

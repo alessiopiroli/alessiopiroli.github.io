@@ -63,6 +63,31 @@ In my spare time, I enjoy bouldering, playing the piano, and reading.
 <a id="projects"></a>
 
 
+<!-- MFM Project -->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/mfm.webp' alt="Qualitative reconstruction of missing frequency components from high-pass and low-pass filtered images in the PASCAL VOC 2007 test set." width="100%">
+    </div>
+  </div>
+  
+  <div class='paper-box-text'>
+    
+    <a href="https://github.com/alessiopiroli/mfm_from_scratch">
+      <strong>MFM from scratch</strong>
+    </a>
+    <br>
+    Implementation from scratch of the paper
+    <i>
+     Masked Frequency Modeling For Self-Supervised Visual Pre-Training
+    </i>
+    in PyTorch.
+    <br>
+  </div>
+</div>
+
+
 <!-- DINO Project -->
 
 <div class='paper-box'>
